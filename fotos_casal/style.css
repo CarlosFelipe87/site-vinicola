@@ -1,0 +1,76 @@
+/* 1. RESET UNIVERSAL: Tira as margens padrões que o navegador cria sozinho */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que as larguras fiquem no tamanho certo */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Muda a fonte */
+}
+
+/* 2. O CORPO DA PÁGINA (Fundo) */
+body {
+    background-color: #121212; /* Cor escura de fundo (estilo Dark Mode) */
+    color: #ffffff; /* Cor do texto geral em branco */
+    display: flex;
+    justify-content: center; /* Centraliza o conteúdo na horizontal */
+    align-items: center;     /* Centraliza o conteúdo na vertical */
+    height: 100vh;           /* Faz o fundo ocupar 100% da altura da tela */
+}
+
+/* 3. A CAIXA DO FORMULÁRIO (O Container) */
+.container-painel {
+    background-color: #1e1e1e; /* Um cinza um pouco mais claro que o fundo */
+    padding: 40px;
+    border-radius: 12px;       /* Arredonda os cantos da caixa */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); /* Cria uma sombra elegante atrás da caixa */
+    width: 100%;
+    max-width: 400px;          /* Limita a largura para ficar bonito no celular ou PC */
+}
+
+/* 4. O TÍTULO */
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ff4757; /* Um tom de vermelho/rosa bem moderno */
+}
+
+/* 5. OS BLOCOS DE CAMPOS */
+.campo-grupo {
+    margin-bottom: 20px; /* Cria um espaçamento entre um campo e outro */
+}
+
+/* As etiquetas (labels) em cima dos inputs */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #ccc;
+}
+
+/* Estilizando as caixas onde o usuário clica/digita */
+input[type="text"], input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #2f3542; /* Fundo dos inputs */
+    border: 1px solid #57606f;  /* Bordinha sutil */
+    border-radius: 6px;
+    color: white;
+}
+
+/* 6. O BOTÃO ENVIAR */
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    background-color: #ff4757; /* Cor de destaque */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s; /* Faz o efeito de mudar de cor ser suave */
+}
+
+/* Efeito quando passa o mouse por cima do botão */
+.btn-enviar:hover {
+    background-color: #e84118; /* Vermelho mais escuro ao passar o mouse */
+}

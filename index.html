@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Casal</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container-painel">
+        <h2>Painel do Casal</h2>
+
+        <form action="http://127.0.0.1:5000/salvar" method="POST" enctype="multipart/form-data">
+            
+            <div class="campo-grupo">
+                <label for="foto">Foto do casal em HD:</label>
+                <input type="file" id="foto" name="foto_casal" accept="image/*" required>
+            </div>
+
+            <div class="campo-grupo">
+                <label for="nome">Nome do casal:</label>
+                <input type="text" id="nome" name="nome_casal" placeholder="Ex: Carlos & ..." required>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar Dados</button>
+        </form>
+    </div>
+
+</body>
+</html>
